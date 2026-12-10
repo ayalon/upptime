@@ -17,6 +17,10 @@ sites:
     url: https://xtramarketing.ch
   - name: jira.ayalon.ch
     url: https://jira.ayalon.ch
+  - name: app.issuefox.ch
+    url: https://app.issuefox.ch/api/health
+  - name: issuefox.ch
+    url: https://issuefox.ch/api/health
 
 assignees:
   - ayalon
