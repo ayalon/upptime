@@ -21,6 +21,10 @@ sites:
     url: https://app.issuefox.ch/api/health
   - name: issuefox.ch
     url: https://issuefox.ch/api/health
+  - name: app.wikifox.ch
+    url: https://app.wikifox.ch/api/health
+  - name: wikifox.ch
+    url: https://wikifox.ch/api/health
 
 assignees:
   - ayalon
